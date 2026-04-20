@@ -1,0 +1,54 @@
+.App {
+  background-color: rgb(46, 46, 46);
+  height: 100vh;
+}
+
+.section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column;
+  gap: 10px;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  padding: 10px;
+  gap: 20px;
+}
+
+.num-div {
+  border: 1px solid white;
+  padding: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.num-div:hover {
+  cursor: pointer;
+  background-color: white;
+}
+
+.num-div.active {
+  background-color: white;
+}
+
+.clear-button {
+  height: 40px;
+  width: 90px;
+  background-color: rgb(90, 90, 90);
+  border-radius: 6px;
+  border: none;
+  color: white;
+}
+
+.clear-button:hover {
+  border: 1px solid rgb(79, 25, 206);
+  border-radius: 6px;
+  cursor: pointer;
+}
